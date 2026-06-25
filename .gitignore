@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+**/.DS_Store
+
+# Mac OS X
+._*
+
+# Zip files
+*.zip
+
+# Environment Variables
+.env
+.env.*
+!.env.example
